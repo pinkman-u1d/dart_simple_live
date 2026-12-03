@@ -1,6 +1,9 @@
 name: Build Android ARM64 APK
 
 on:
+  push:
+    branches:
+      - pinkman-u1d-pitch-1
   workflow_dispatch:
 
 jobs:
